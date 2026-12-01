@@ -29,6 +29,11 @@ Each video contains a mechanism, a concrete analogy, and a worked example. Video
 | Business liability | Business losses draw on a sole trader's personal funds. The limited-company example shows a protected personal account. | [Watch](videos/liability.mp4) | [View](images/liability-contact-sheet.jpg) |
 | Radioactive half-life | A decay curve, quantities, and the schematic nuclei display advance together over elapsed time. | [Watch](videos/half_life.mp4) | [View](images/half_life-contact-sheet.jpg) |
 
+## Animation progression
+
+[Watch How Neural Networks Work](videos/neural-networks-a5.mp4) — a narrated, three-chapter prototype. The technical drawings build up as the lesson plays, values move into the calculation, and the final prediction stays on screen for review. This hand-authored prototype demonstrates how the storyboard renderer handles composition, motion, and timing.
+
+
 ## What this demonstrates
 
 The seven golden lessons contain **21 chapters**. Their plans were written by hand and passed through the engine's compiler and validation gates. The visible results come from code-owned state. Narrated values are filled from the computed values used by the stage.
